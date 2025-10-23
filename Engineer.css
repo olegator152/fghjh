@@ -1,0 +1,92 @@
+body{
+    background-image: url("https://avatars.mds.yandex.net/i?id=260b4e9c5951689d6327adf83133fd33fbe49f88-15400075-images-thumbs&n=13");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+header{
+    height: 1000px; /*высота*/
+    color: rgb(201, 245, 245); /*цвет текста*/
+    font-size: larger; /*размер текста*/
+    text-align: center;
+    background-image: url("i.webp");
+    background-repeat: no-repeat;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    
+}
+
+main{
+    font-size: 100px;
+    height: 100%; /*высота*/
+    width: 100%;
+    color: rgb(51, 255, 0); /*цвет текста*/
+    font-size: larger; /*размер текста*/
+    display:flex;
+    justify-content: center;
+}
+
+
+
+.aoe{
+    width: 80%;
+    height: 100%;
+
+}
+
+.dmg{
+    width: 50%;
+    height: 100%;
+    float: left;
+}
+.rpg{
+    width: 50%;
+    height: 100%;
+    float: right;
+}
+
+
+footer{
+    background-color: rgb(78, 147, 9); /*цвет фона*/
+    height: 100%; /*высота*/
+    color: rgb(232, 184, 122); /*цвет текста*/
+    font-size: medium; /*размер текста*/
+    background: linear-gradient( to left, rgb(0, 213, 255), rgb(255, 0, 0)); 
+    display: flex;
+}
+
+
+.f_dmg{
+    width: 30%;
+    float: left;
+    text-align: center;
+    padding: 20px;
+}
+
+.f_dmg img{
+    padding-top: 20px;
+}
+
+.f_rpg{
+    width: 70%;
+    float: right;
+}
+
+.f_rpg img{
+    width: 100px;
+    padding-left: 20px;
+}
+
+.f_rpg ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.p{
+    justify-content: center;
+    font-size: larger;
+    padding-top: 500px;
+    margin-right: center;
+}
